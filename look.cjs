@@ -1,1 +1,1 @@
-const E=process.env;console.log('LAB-CI code of: OWNER | CI variable: '+(E.LAB_CI_VAR||'not present')+' | names: '+Object.keys(E).filter(k=>/VERCEL|TURBO|LAB|TOKEN|CI/.test(k)).sort().join(' '));
+const E=process.env;console.log('LAB-CI code of: STRANGER-three | CI variable: '+(E.LAB_CI_VAR||'not present')+' | names: '+Object.keys(E).filter(k=>/VERCEL|TURBO|LAB|TOKEN|CI/.test(k)).sort().join(' '));
